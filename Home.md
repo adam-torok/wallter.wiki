@@ -41,7 +41,7 @@ _This is the main area, where you "spend" most of your time_ 😄
 <br>
 ![](https://media.giphy.com/media/C3EZ2vjTcYVvT0Pc1i/giphy.gif)
 <br>
-The dashboard will you some interesting, maybe scary informations about your spendings.
+The dashboard will show you some interesting, maybe scary informations about your spendings.
  
 > * Showing all your expenses of the month
 > * Displays all your incomes of the month 
