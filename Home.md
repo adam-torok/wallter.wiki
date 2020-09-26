@@ -17,7 +17,10 @@ This is one of my many side projects - a financial app that keeps you updated ab
 
 **Authentication and onboarding**
 > * Firebase email and password authenticator, planning on making facebook and google login also
-//Sorry about the low quality and short gifs - made via giphy 
+<br>
+_Sorry about the low quality and short gifs - made via giphy_ 
+<br>
+
 ![Login and profile](https://media.giphy.com/media/PxwjS5d4RkFMXW4HIJ/giphy.gif)
 ![](https://media.giphy.com/media/QU1DroOQXUsDHjPbH6/giphy.gif)
 
